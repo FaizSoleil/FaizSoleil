@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-# 大家好，我是 "Soleil"
+# 大家好
 Learning, creating, and learning to create.
 
 ### Tools I Use
