@@ -14,7 +14,7 @@ Learning, creating, and learning to create.
 
 ### Activity
 <div align="center">
-    <img alt='Metrics' src='https://github.com/FaizSoleil/FaizSoleil/blob/data/github-metrics.svg'>
+  <img alt="Metrics" src="https://raw.githubusercontent.com/FaizSoleil/FaizSoleil/data/github-metrics.svg">
 </div>
 <!--
 **FaizSoleil/FaizSoleil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
