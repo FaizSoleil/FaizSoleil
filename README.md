@@ -5,12 +5,12 @@ Learning, creating, and learning to create.
 
 ### Tools I Use
 <a href="https://skillicons.dev" target="_blank" rel="noreferrer" style="text-decoration: none">
-  <img src="https://skillicons.dev/icons?i=discord,emacs,neovim,ocaml,clojure,crystal,ableton,bash,powershell,llvm,aws,babel,bsd,cassandra,deno,bots,elysia,flask,instagram, windows&perline=10" />
+  <img src="https://skillicons.dev/icons?i=discord,emacs,neovim,ocaml,clojure,crystal,ableton,bash,powershell,llvm,aws,babel,bsd,cassandra,deno,bots,elysia,flask,instagram,windows&perline=10" />
 </a>
 
 ### Activity
 <div align="center">
-    <img alt='Metrics' src='https://github.com/sbxte/sbxte/blob/data/github-metrics.svg'>
+    <img alt='Metrics' src='https://github.com/FaizSoleil/FaizSoleil/blob/data/github-metrics.svg'>
 </div>
 <!--
 **FaizSoleil/FaizSoleil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
