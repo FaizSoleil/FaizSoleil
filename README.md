@@ -1,9 +1,8 @@
 <!-- markdownlint-disable -->
 
 # 大家好
-Learning, creating, and learning to create.
 
-### Tools I Use
+## Tools I Use
 <a href="https://skillicons.dev" target="_blank" rel="noreferrer" style="text-decoration: none">
   <img src="https://skillicons.dev/icons?i=discord,emacs,neovim,ocaml,clojure,crystal,ableton,bash,powershell,aws,babel,gmail,eclipse,cassandra,deno,bots,elysia,flask,instagram,bevy&perline=10" />
 </a>
@@ -12,8 +11,8 @@ Learning, creating, and learning to create.
   <img src="https://skillicons.dev/icons?i=windows,windows,windows,windows&perline=5" />
 </a>
 
-### Activity
-<div align="center">
+## Activity
+<div>
   <img alt="Metrics" src="https://raw.githubusercontent.com/FaizSoleil/FaizSoleil/data/github-metrics.svg">
 </div>
 <!--
